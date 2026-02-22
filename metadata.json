@@ -1,0 +1,6 @@
+{
+    "uuid": "altra-monitor@visaginas",
+    "name": "Altra Meteo Monitor",
+    "description": "Данные с altra.lt в твоей панели",
+    "icon": "weather-clear"
+}

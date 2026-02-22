@@ -1,0 +1,11 @@
+.applet-box {
+    padding: 0 4px;
+}
+
+.applet-label {
+    padding-right: 5px; /* Увеличь до 15, чтобы между блоками был воздух */
+    color: white;
+}
+.applet-icon {
+    margin-top: 1px; /* Сдвинет иконку чуть ниже, чтобы она была вровень с буквами */
+}
